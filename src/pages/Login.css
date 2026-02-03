@@ -1,0 +1,111 @@
+/* 1. Full Page Wrapper */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* 2. Login Card Container */
+.login-card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  min-height: 520px; /* Slightly increased for better breathing room */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 3. Content Spacer (This pushes the footer down) */
+.login-content {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertically centers the form inside the space */
+}
+
+/* 4. Typography */
+.login-card h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.login-card p {
+  color: #64748b;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* 5. Form Styling */
+.form-group {
+  text-align: left;
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 0.6rem;
+}
+
+.login-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  color:#0f172a;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+  background-color: #fff;
+}
+
+/* 6. Primary Button */
+.login-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.2s;
+  margin-top: 1rem;
+}
+
+.login-button:hover {
+  background-color: #1d4ed8;
+}
+
+.login-button:active {
+  transform: scale(0.98);
+}
+
+/* 7. Footer Section */
+.login-footer {
+  margin-top: auto; /* Ensures it stays at the bottom */
+  font-size: 0.8rem;
+  color: #94a3b8;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 1.5rem;
+}

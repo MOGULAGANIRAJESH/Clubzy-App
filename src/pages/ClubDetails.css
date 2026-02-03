@@ -1,0 +1,88 @@
+/* Container for both Details and Members */
+.management-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.management-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 700px;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.management-card h1, .management-card h2 {
+  color: #0f172a;
+  margin-bottom: 1rem;
+}
+
+.id-badge {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+/* Button & Link Styles */
+.action-group {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.back-link {
+  color: #64748b;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.back-link:hover {
+  color: #2563eb;
+}
+
+/* Member List Styles */
+.member-list {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+}
+
+.member-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  background: #f8fafc;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #edf2f7;
+  transition: transform 0.1s ease;
+}
+
+.member-item:hover {
+  transform: scale(1.01);
+  border-color: #cbd5e1;
+}
+
+.member-avatar {
+  width: 32px;
+  height: 32px;
+  background: #2563eb;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}

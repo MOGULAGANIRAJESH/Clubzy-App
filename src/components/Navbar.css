@@ -1,0 +1,176 @@
+/* =========================
+   CORE SIDEBAR
+========================= */
+.sidebar {
+  width: 200px;
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 1.5rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BRAND
+========================= */
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px;
+  margin-bottom: 2rem;
+}
+
+.brand-icon {
+  font-size: 1.5rem;
+}
+
+.sidebar-brand h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Nav items */
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #94a3b8;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+/* Active route */
+.nav-item.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================
+   ICONS
+========================= */
+.nav-icon {
+  margin-right: 10px;
+  font-size: 1.2rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  color: #e5e7eb;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+}
+
+.nav-item:hover .nav-icon,
+.nav-item.active .nav-icon,
+.login-link:hover .nav-icon,
+.logout-btn-inline:hover .nav-icon {
+  color: #ffffff;
+}
+
+/* =========================
+   LOGIN / LOGOUT (BELOW SETTINGS)
+========================= */
+.login-link,
+.logout-btn-inline {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Login button */
+.login-link {
+  color: #22c55e;
+}
+
+.login-link:hover {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+/* Logout button */
+.logout-btn-inline {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: #fca5a5;
+}
+
+.logout-btn-inline:hover {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+/* =========================
+   FOOTER (USER INFO)
+========================= */
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 1.25rem;
+  border-top: 1px solid #1e293b;
+}
+
+.user-info {
+  padding: 0 8px;
+}
+
+.user-name {
+  display: block;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #e5e7eb;
+}
+
+.user-email {
+  font-size: 0.75rem;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-height: 500px) {
+  .sidebar {
+    overflow-y: auto;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 1rem;
+  }
+}

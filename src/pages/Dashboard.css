@@ -1,0 +1,91 @@
+/* Container to handle full-screen centering */
+.dashboard-wrapper {
+  display: flex;
+  justify-content: center; /* Horizontal center */
+  align-items: flex-start; /* Start from top but centered horizontally */
+  min-height: 80vh;
+  width: 100%;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 900px; /* Limits width for better readability */
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.dashboard-header {
+  text-align: center; /* Center the welcome text */
+  margin-bottom: 40px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+/* Stats Grid - Centering items internally */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 50px;
+  justify-content: center;
+}
+
+.stat-card {
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  text-align: center; /* Center the numbers and labels */
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #64748b;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.stat-value {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #2563eb;
+  margin: 10px 0;
+}
+
+/* Quick Actions - Centered */
+.actions-section {
+  padding: 40px;
+  background: #f8fafc;
+  border-radius: 20px;
+  border: 1px dashed #cbd5e1;
+  text-align: center;
+}
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center; /* Centers the buttons */
+  margin-top: 20px;
+}
+
+.action-btn {
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.btn-create { background: #2563eb; color: white; }
+.btn-report { background: white; border: 1px solid #e2e8f0; color: #334155; }
